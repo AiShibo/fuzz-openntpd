@@ -1,0 +1,80 @@
+ntpd-log.o: log.c ../include/stdio.h /usr/include/stdio.h \
+  /usr/include/sys/cdefs.h /usr/include/sys/_null.h \
+  /usr/include/sys/_types.h /usr/include/machine/_types.h \
+  /usr/include/x86/_types.h /usr/include/machine/_limits.h \
+  /usr/include/x86/_limits.h ../include/stdlib.h /usr/include/stdlib.h \
+  /usr/include/sys/stat.h /usr/include/sys/_timespec.h \
+  ../include/sys/time.h /usr/include/sys/time.h \
+  /usr/include/sys/_timeval.h ../include/sys/types.h \
+  /usr/include/sys/types.h ../include/machine/endian.h \
+  /usr/include/machine/endian.h /usr/include/x86/endian.h \
+  /usr/include/sys/_endian.h /usr/include/sys/_pthreadtypes.h \
+  /usr/include/sys/_stdint.h /usr/include/sys/bitcount.h \
+  /usr/include/sys/select.h /usr/include/sys/_sigset.h \
+  /usr/include/sys/timespec.h \
+  /usr/local/llvm19/lib/clang/19/include/stdint.h /usr/include/stdint.h \
+  /usr/include/machine/_stdint.h /usr/include/x86/_stdint.h \
+  /usr/include/sys/_clock_id.h ../include/time.h /usr/include/time.h \
+  /usr/include/xlocale/_time.h \
+  /usr/local/llvm19/lib/clang/19/include/stdarg.h /usr/include/stdarg.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg_header_macro.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg___gnuc_va_list.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg_va_list.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg_va_arg.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg___va_copy.h \
+  /usr/local/llvm19/lib/clang/19/include/__stdarg_va_copy.h \
+  ../include/string.h /usr/include/string.h /usr/include/strings.h \
+  /usr/include/xlocale/_strings.h /usr/include/xlocale/_string.h \
+  /usr/include/syslog.h /usr/include/errno.h log.h
+../include/stdio.h:
+/usr/include/stdio.h:
+/usr/include/sys/cdefs.h:
+/usr/include/sys/_null.h:
+/usr/include/sys/_types.h:
+/usr/include/machine/_types.h:
+/usr/include/x86/_types.h:
+/usr/include/machine/_limits.h:
+/usr/include/x86/_limits.h:
+../include/stdlib.h:
+/usr/include/stdlib.h:
+/usr/include/sys/stat.h:
+/usr/include/sys/_timespec.h:
+../include/sys/time.h:
+/usr/include/sys/time.h:
+/usr/include/sys/_timeval.h:
+../include/sys/types.h:
+/usr/include/sys/types.h:
+../include/machine/endian.h:
+/usr/include/machine/endian.h:
+/usr/include/x86/endian.h:
+/usr/include/sys/_endian.h:
+/usr/include/sys/_pthreadtypes.h:
+/usr/include/sys/_stdint.h:
+/usr/include/sys/bitcount.h:
+/usr/include/sys/select.h:
+/usr/include/sys/_sigset.h:
+/usr/include/sys/timespec.h:
+/usr/local/llvm19/lib/clang/19/include/stdint.h:
+/usr/include/stdint.h:
+/usr/include/machine/_stdint.h:
+/usr/include/x86/_stdint.h:
+/usr/include/sys/_clock_id.h:
+../include/time.h:
+/usr/include/time.h:
+/usr/include/xlocale/_time.h:
+/usr/local/llvm19/lib/clang/19/include/stdarg.h:
+/usr/include/stdarg.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg_header_macro.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg___gnuc_va_list.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg_va_list.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg_va_arg.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg___va_copy.h:
+/usr/local/llvm19/lib/clang/19/include/__stdarg_va_copy.h:
+../include/string.h:
+/usr/include/string.h:
+/usr/include/strings.h:
+/usr/include/xlocale/_strings.h:
+/usr/include/xlocale/_string.h:
+/usr/include/syslog.h:
+/usr/include/errno.h:
+log.h:

@@ -1,0 +1,20 @@
+socket.lo: socket.c ../include/sys/socket.h /usr/include/sys/socket.h \
+  /usr/include/sys/cdefs.h /usr/include/sys/_types.h \
+  /usr/include/machine/_types.h /usr/include/x86/_types.h \
+  /usr/include/machine/_limits.h /usr/include/x86/_limits.h \
+  /usr/include/sys/_iovec.h /usr/include/sys/_timeval.h \
+  /usr/include/machine/_align.h /usr/include/x86/_align.h \
+  /usr/include/sys/_sockaddr_storage.h
+../include/sys/socket.h:
+/usr/include/sys/socket.h:
+/usr/include/sys/cdefs.h:
+/usr/include/sys/_types.h:
+/usr/include/machine/_types.h:
+/usr/include/x86/_types.h:
+/usr/include/machine/_limits.h:
+/usr/include/x86/_limits.h:
+/usr/include/sys/_iovec.h:
+/usr/include/sys/_timeval.h:
+/usr/include/machine/_align.h:
+/usr/include/x86/_align.h:
+/usr/include/sys/_sockaddr_storage.h:
